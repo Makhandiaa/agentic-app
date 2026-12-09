@@ -1,0 +1,8 @@
+# Environments
+.env
+.venv/
+env/
+ENV/
+
+# Claude Code local worktrees
+.claude/worktrees/
